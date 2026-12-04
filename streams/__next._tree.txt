@@ -1,9 +1,5 @@
-:HL["/garage/_next/static/css/01eda2ea0c8d4de9.css","style"]
+:HL["/garage/_next/static/css/e01f93791656db30.css","style"]
 :HL["/garage/images/logo-v2.jpg","image"]
-:HL["https://teddyfood.com/uploads/38a5452f2673f72439bf4ec43894155b.jpeg","image"]
-:HL["https://teddyfood.com/uploads/510a2a4c130eaf9cdb64258f8985c8d4.jpeg","image"]
-:HL["https://teddyfood.com/uploads/afd5df15c742257c3bed64d35bd0d6f9.jpeg","image"]
-:HL["https://teddyfood.com/uploads/f939c52e118613af832c8082a6587a9f.jpeg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"streams","h":96,"c":"$Q2"}]]
-0:{"b":"7hIIwj7ea9qeNWA0cPXIs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qVBz6GejoenMkGQuZEh1b","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
