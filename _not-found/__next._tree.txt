@@ -1,4 +1,4 @@
-:HL["/garage/_next/static/css/e01f93791656db30.css","style"]
+:HL["/garage/_next/static/css/97f65db0be65148d.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"qVBz6GejoenMkGQuZEh1b","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"b-2nF1guBmhcCZj8bKre4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
